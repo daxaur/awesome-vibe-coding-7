@@ -272,6 +272,7 @@ Full-featured coding agents that work from the command line.
 | 🔥 [Aider](https://aider.chat/) | Free | Git integration | Best open-source AI pair programmer. Works with any editor, commits changes. |
 | [Goose](https://github.com/block/goose) | Free | Extensibility | Block's open-source AI developer agent. Plugin system for custom tools. |
 | [RA.Aid](https://github.com/ai-christianson/RA.Aid) | Free | Research tasks | Research-focused AI dev agent. Combines coding with information gathering. |
+| [OpenPaw](https://github.com/daxaur/openpaw) | Free | Personal assistant | Turns Claude Code into a personal assistant with 38 skills — email, calendar, Spotify, Slack, smart home. |
 
 ### AI-Enhanced Terminals
 
